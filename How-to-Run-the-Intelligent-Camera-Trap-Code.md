@@ -13,6 +13,9 @@ You will need to install the following software to use the Camera Trap program:
   avconv  
   v4l-utils  
 
+**Camera Setup**
+The program is designed to run on a complete unit, so some camera setup is required if it is being run independently of a complete camera trap. 
 
 
+**Run the Program**
 
